@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "editor": "Editor",
+    "library": "Document Library",
+    "dashboard": "Dashboard",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "common": {
+    "save": "Save",
+    "saved": "Draft Saved",
+    "saving": "Saving...",
+    "import": "Import",
+    "check": "Check All",
+    "delete": "Delete",
+    "open": "Open",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "pro": "Pro Member"
+  },
+  "editor": {
+    "placeholder": "Start typing or paste Thai text here...",
+    "qualityScore": "Quality Score",
+    "recommendations": "Formal Recommendations",
+    "noErrors": "No errors found at the moment.",
+    "checkAction": "Check All Pages"
+  },
+  "library": {
+    "title": "Your Document Library",
+    "newDoc": "Create New Work",
+    "search": "Search document name...",
+    "lastEdited": "Last edited"
+  },
+  "dashboard": {
+    "title": "Usage Dashboard",
+    "quota": "Token Quota (Pro Plan)",
+    "used": "Used",
+    "remaining": "Remaining",
+    "totalQuota": "Total Quota",
+    "history": "Check History",
+    "points": "Earned Points",
+    "speed": "AI Speed"
+  },
+  "settings": {
+    "title": "Personal Settings",
+    "profile": "Profile Information",
+    "email": "Email",
+    "security": "Security",
+    "changePassword": "Change Password",
+    "twoFactor": "Two-Factor Authentication (2FA)",
+    "dangerZone": "Danger Zone",
+    "deleteDesc": "Once the account is deleted, all document data will be lost and cannot be recovered.",
+    "deleteBtn": "Delete User Account",
+    "deleteConfirm": "Are you sure you want to delete the account? This action cannot be reversed."
+  }
+}
